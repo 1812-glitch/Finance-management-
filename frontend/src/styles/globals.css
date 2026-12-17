@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #192830;
+  --color-secondary: #3f665c;
+  --color-tertiary: #8a4f3c;
+  --color-error: #994343;
+  --color-warning: #805600;
+  --color-surface: #f7fafd;
+  --color-on-surface: #181c1f;
+  --color-outline-variant: #c3c7ca;
+}
+
+@layer components {
+  .card {
+    @apply bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg;
+  }
+
+  .input-field {
+    @apply w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md placeholder:text-on-surface-variant focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-gutter-sm px-4 py-2 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary;
+  }
+
+  .btn-outline {
+    @apply px-4 py-2 rounded border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary;
+  }
+
+  .btn-sm-outline {
+    @apply px-2.5 py-1 rounded border border-outline-variant font-label text-label-md hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary;
+  }
+
+  .dialog-panel {
+    @apply w-full max-w-md rounded-md bg-surface-container-lowest border border-outline-variant p-gutter-lg text-on-surface shadow-xl backdrop:bg-primary/40;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+[hidden] {
+  display: none !important;
+}

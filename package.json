@@ -1,0 +1,17 @@
+{
+  "name": "vespera-finance",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev:backend": "npm --workspace=backend run dev",
+    "dev:frontend": "npm --workspace=frontend run dev",
+    "seed": "npm --workspace=backend run seed",
+    "test:backend": "npm --workspace=backend test",
+    "test:frontend": "npm --workspace=frontend test",
+    "test": "npm run test:backend && npm run test:frontend",
+    "build": "npm --workspace=frontend run build"
+  }
+}
